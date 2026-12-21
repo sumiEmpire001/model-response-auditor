@@ -1,0 +1,2 @@
+## C++ companion
+This C++11 engine implements bounded text length, required/banned substring and simple HTTP(S) marker checks. It counts bytes and performs ASCII-only case folding; Python remains authoritative for Unicode casefold and JSON/CLI behavior. URL detection is not a URL parser or security control. This tool does not fact-check claims.
